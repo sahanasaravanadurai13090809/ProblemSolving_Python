@@ -1,0 +1,2 @@
+1002 : ('Priya Sharma', 28, 'Neurology', 600)
+1005 : ('Rahul Kumar', 50, 'Neurology', 600)

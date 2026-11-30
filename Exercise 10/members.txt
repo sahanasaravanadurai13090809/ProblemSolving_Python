@@ -1,0 +1,5 @@
+(101, 'Arun', 12) Fee: 1200
+(102, 'Priya', 8) Fee: 800
+(103, 'Karthik', 15) Fee: 1500
+(104, 'Meena', 5) Fee: 500
+(105, 'Rahul', 10) Fee: 1000

@@ -1,0 +1,16 @@
+Expense records
+('Food', 450)
+('Transport', 300)
+('Accommodation', 1500)
+('Shopping', 800)
+('Food', 250)
+('Transport', 200)
+('Food', 350)
+
+Category-wise Expenditure
+Food: 1050
+Transport: 500
+Accommodation: 1500
+Shopping: 800
+
+Total Expenditure: 3850
